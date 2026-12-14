@@ -1,5 +1,3 @@
-# Strange-Designs-Showcase
-An interactive virtual 3D art exhibition from Salzburg, Austria. Hand-drawn art meets digital worlds.
 # 🎨 Strange Designs – Welcome to my world
 
 ### Hand-drawn art meets interactive 3D worlds
