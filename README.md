@@ -1,11 +1,11 @@
 # 🎨 Strange Designs – Welcome to my world
 
-<img<img width="1183" height="725" alt="image" src="https://github.com/user-attachments/assets/402554d7-651c-4e57-812f-f56820e23b05" />
- width="347" height="428" alt="image" src="https://github.com/user-attachments/assets/126a550c-f7f4-4933-8f61-e340f18df7b4" />
+<img< width="1183" height="725" alt="image" src="https://github.com/user-attachments/assets/402554d7-651c-4e57-812f-f56820e23b05" />
+<img width="347" height="428" alt="image" src="https://github.com/user-attachments/assets/126a550c-f7f4-4933-8f61-e340f18df7b4" />
 <img width="412" height="276" alt="image" src="https://github.com/user-attachments/assets/f79eef71-85a2-4142-9303-3d1d65ce90d5" />
 <img width="447" height="560" alt="image" src="https://github.com/user-attachments/assets/266d613c-6ded-44f7-b91d-4c5fa1db3882" />
 <img width="420" height="556" alt="image" src="https://github.com/user-attachments/assets/b82e6391-6d14-4911-b39f-43cb41a92d38" />
-<img width="1161" height="332" alt="image" src="https://github.com/user-attachments/assets/d5556d0b-a56c-4eae-a322-0ab163ae0
+<img width="1161" height="332" alt="image" src="https://github.com/user-attachments/assets/d5556d0b-a56c-4eae-a322-0ab163ae0" />
 <img width="1751" height="373" alt="image" src="https://github.com/user-attachments/assets/adadb7c7-1e9c-40f7-9387-7440eb2b89e7" />
 
 
